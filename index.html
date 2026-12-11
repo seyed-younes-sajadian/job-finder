@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="javascript.js"  defer type="module"></script>
+    <script src="https://kit.fontawesome.com/bf3e62fc49.js" crossorigin="anonymous"></script>
+    <title>job finder</title>
+
+</head>
+<body>
+    <div class="background">
+        <img class="pattern" src="./images/topography.svg" alt="pattern">
+    </div>
+    
+    <div class="header" >
+        
+
+        <div class="logo_and_bookmarks_div" >
+            <a href="/"><img src="images/logo.png"></a>
+            <button class="bookmarks-btn">Bookmarks <i class="fa-solid fa-caret-down bookmarks-btn__icon"></i></button>
+            <ul class="job-list job-list--bookmarks">
+
+            </ul>            
+        </div>
+
+
+        <form class="searchBox_div">
+            <button type="submit"><img src="images/magnifying-glass-solid-full.svg"></button>
+            <input class="textbox" placeholder="Search" type="text" ></input>
+        </form>
+
+        <section class="error">
+            <i class="fa-solid fa-circle-exclamation" style="color: rgb(197, 0, 0);"></i>
+            <div class="error__right">
+                <p class="error__title">Something went wrong</p>
+                <p class="error__text">Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+            </div>
+        </section>
+
+    </div>
+
+    <div class="main_body">
+
+        <div class="wrapper">
+
+            <div class="options_div">
+                    <div class="options_div_header">
+                        <div class="options_div_header_showNumberOfResults">
+                            <div class="NumberOfResults">0</div>
+                            <span>Results</span>
+                        </div>
+                        <div class="options_div_header_part2">
+                            <div class="options_div_header_part2_sort"><i class="fa-solid fa-arrow-down-short-wide"></i></div>
+                            <button class="options_div_header_part2_relewant hover_efect">Relevant</button>
+                            <button class="options_div_header_part2_recent hover_efect">Recent</button>
+                        </div>
+                    </div>
+
+
+                    <div class="options_div_results">
+
+                        <div class="loading">
+                            <div class="loadings_circle">
+                                <div class="loader"></div>
+                            </div>
+                        </div>
+
+                        <div class="options_div_hide">
+                        </div>
+                    </div>
+                    <div class="options_div_pageNmber">
+                        <div class="options_div_pageNmber_praviousPage hover_efect flashHide"><i class="fa-solid fa-arrow-left-long"></i></div>
+                        <div class=" numberOfPage ">1</div>
+                        <div class=" options_div_pageNmber_nextPage hover_efect"><i class="fa-solid fa-arrow-right-long"></i></div>
+                    </div>
+            </div>
+
+            <div class="results">
+                <div class="no_results">
+                    <div class="first_message">What are you looking for?</div>
+                    <div class="secand_message">start by searching for any tcholagy </div>
+                    <div class="secand_message_part2">your ldeal job is working with</div>
+                </div>
+
+
+                <div class="res_loading">
+                    <div class="loadings_circle">
+                        <div class="loader"></div>
+                    </div>
+                </div>
+
+                <div class="selected_result_div">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
