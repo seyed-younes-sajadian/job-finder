@@ -6,7 +6,7 @@ import { state } from './common.js';
 const detail = option => {return `
     <div class="selected_result">
         <div class="image_div">
-            <img class="result_image" src="${option.coverImgURL}" onerror="this.onerror=null; this.src='./images/result_Imagee.jpg';" alt="image">        
+            <img class="result_image" src="${option.coverImgURL}" onerror="this.onerror=null; this.src='./images/result_Image.jpg';" alt="image">        
 
             <div class="on_image_info">
 
