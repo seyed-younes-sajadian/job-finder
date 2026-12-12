@@ -36,9 +36,9 @@ const detail = option => {return `
         </div>
 
         <div class="part2">
-            <div class="employment_type part2EL"><img src="./images/clock-solid-full.svg" alt=""><span class="employment_type_span">${option.duration}</span></div>
-            <div class="salary part2EL"><img src="./images/dollar-sign-solid-full.svg" alt=""><span class="salary_span">${option.salary}</span></div>
-            <div class="job_location part2EL"><img src="./images/location-dot-solid-full.svg" alt=""><span class="job_location_span">${option.location}</span></div>                        
+            <div class="employment_type part2EL"><img src="images/clock-solid-full.svg" alt=""><span class="employment_type_span">${option.duration}</span></div>
+            <div class="salary part2EL"><img src="images/dollar-sign-solid-full.svg" alt=""><span class="salary_span">${option.salary}</span></div>
+            <div class="job_location part2EL"><img src="images/location-dot-solid-full.svg" alt=""><span class="job_location_span">${option.location}</span></div>                        
         </div>
 
         <div class="part3">
