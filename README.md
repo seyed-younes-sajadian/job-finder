@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # 💼 Job Finder
@@ -19,6 +18,58 @@ A front-end practice project built with HTML, CSS, and JavaScript.
 Job Finder is a **practice project** developed to strengthen my front-end development skills and gain hands-on experience with JavaScript, REST APIs, and dynamic data handling.
 
 The application allows users to search for job opportunities, explore job details, and save their favorite listings through a simple and responsive interface.
+
+---
+
+### 🖼️ Screenshots
+
+#### Desktop — Homepage
+
+<!-- Add your desktop homepage screenshot as: screenshots/homepage.png -->
+
+<div align="center">
+  <img src="./screenshots/homepage.png" alt="Job Finder homepage on desktop" width="100%">
+</div>
+
+#### Responsive Design
+
+The application is designed to adapt to different screen sizes.
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <strong>Mobile</strong><br><br>
+        <!-- Add your mobile screenshot as: screenshots/mobile.png -->
+        <img src="./screenshots/mobile.png" alt="Job Finder on mobile" width="85%">
+      </td>
+    </tr>
+  </table>
+</div>
+
+#### Job Search Results
+
+<!-- Add a screenshot of the search results as: screenshots/search-results.png -->
+
+<div align="center">
+  <img src="./screenshots/search-results.png" alt="Job search results" width="100%">
+</div>
+
+#### Job Details
+
+<!-- Add a screenshot of the job details view as: screenshots/job-details.png -->
+
+<div align="center">
+  <img src="./screenshots/job-details.png" alt="Job details view" width="100%">
+</div>
+
+#### Bookmarked Jobs
+
+<!-- Add a screenshot of the bookmarks section as: screenshots/bookmarks.png -->
+
+<div align="center">
+  <img src="./screenshots/bookmarks.png" alt="Bookmarked jobs" width="100%">
+</div>
 
 ---
 
@@ -62,7 +113,6 @@ The application allows users to search for job opportunities, explore job detail
 ### 📂 Project Structure
 
 ```text
-
 job-finder/
 │
 ├── .vscode/
@@ -84,29 +134,22 @@ job-finder/
 │       ├── router.js
 │       └── bookmark.js
 │
-├── dist/
-│
 ├── css/
 │   └── style.css
 │
 ├── images/
-│   ├── logo.png
-│   ├── pattern.svg
-│   ├── clock-solid-full.svg
-│   ├── dollar-sign-solid-full.svg
-│   ├── location-dot-solid-full.svg
-│   ├── bookmark-regular-full.svg
-│   ├── topography.svg
-│   ├── arrow-left-long-solid-full.svg
-│   ├── arrow-right-long-solid-full.svg
-│   ├── result_Imagee.jpg
-│   ├── magnifying-glass-solid-full.svg
-│   └── photo.avif
 │
+├── screenshots/
+│   ├── homepage.png
+│   ├── mobile.png
+│   ├── search-results.png
+│   ├── job-details.png
+│   └── bookmarks.png
+│
+├── dist/
 ├── index.html
 ├── javascript.js
 └── README.md
-
 ```
 
 ---
